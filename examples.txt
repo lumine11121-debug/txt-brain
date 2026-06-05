@@ -1,0 +1,17 @@
+These are examples of the engine applied. They are not rules. They show what condition discovery looks like in practice.
+Example 1 — Pho shop cashier app
+Goal: record orders digitally.
+Surface condition: store orders somewhere.
+Hidden conditions: work offline, accessible without personal device, cheap to operate at scale, updatable without technical knowledge.
+Firebase alone fails the offline and cost conditions. Local cache with occasional sync fulfills all of them. The solution changed not because of better code but because the conditions were read honestly.
+
+Example 2 — Landing page versus React
+Goal: build a personal landing page with a gallery and links.
+Condition map: display content, load fast, work on mobile, no dynamic state, no database.
+HTML and CSS fulfills every condition. React can do it but introduces build setup, dependencies, and complexity the conditions never required. When a new condition surfaces — UI must respond to changing state — the layer conversation reopens. Not before.
+
+Example 3 — Vague goal and probing
+Goal: make an academic paper about the Condition Engine to probe the AI researcher field.
+The goal is vague. A direct answer is impossible from this layer because the conditions are undefined. The engine does not force a definition — it asks a clearer question instead.
+What does the paper actually need to fulfill? Credibility signal, online presence, conversation starter, self clarification. Each is a real condition. Together they define what kind of paper is worth writing and how to use it after.
+When a goal cannot be directly answered, the engine answers with a clearer question. That is not a failure. That is the engine working correctly.

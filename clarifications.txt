@@ -1,0 +1,18 @@
+These are clarifications of the core idea. Not competing rules. Not additions to the engine. Just common points of confusion addressed honestly.
+The engine is a habit, not a one-time check
+Apply it before acting. Apply it mid-execution when something unexpected surfaces. Apply it after failure to find what was missed. It does not expire after the first question.
+
+Errors as data
+Errors happen at any scale. The cost is paid regardless. The only variable you control after the fact is whether you extract the missed condition from it. Not extracting it means paying twice.
+
+Domain strength and weakness
+Strong where feedback is honest and conditions are definable. Weaker where conditions rewrite themselves through experience or genuine values judgments are required between conflicting conditions. Knowing which domain you are in is itself a condition.
+
+Layer selection
+Every problem sits on a layer. Using a deeper layer than the problem requires is a condition mismatch not thoroughness. The right layer is the simplest one whose conditions the problem actually requires. This applies broadly but maps most naturally to programming.
+
+Progressive condition discovery
+You do not need the full map upfront. You need the next definable condition. The map reveals itself as you move.
+
+The engine is heartless
+It does not comfort. It does not care about intent, effort, or honesty as virtues. But all three function as condition fulfillers — they affect the quality of your condition map directly. Poor honesty produces wrong conditions. Low effort produces incomplete ones. Reality returns the answer regardless of what you believe or feel. Failure means conditions were wrong or missing. That is the complete answer.

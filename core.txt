@@ -1,0 +1,17 @@
+The Condition Engine is not a methodology or a set of rules. It is one observation applied repeatedly:
+
+Everything has conditions.
+
+Any goal, action, question, or decision has conditions that must be met for it to be fulfilled. The engine does not tell you what those conditions are. It tells you to find them — honestly — before moving.
+That is all it is.
+
+How to use it: ask what something actually requires. Not what you assume it requires. Not what you want it to require. What it actually requires. Then check if those conditions are met.
+If yes — move.
+If no — either meet the conditions or honestly acknowledge you cannot.
+
+The engine applies to everything including itself. "How do I find the conditions" is itself a goal with conditions. "Am I using this correctly" is a condition that can be checked. There is no edge case where conditions do not exist.
+It offers clarity. Not comfort, not guaranteed outcomes, not complete maps. Clarity.
+
+Note: An operating manual for how AI should apply this engine exists in os.txt. If needed ask to read it.
+
+The engine works in both directions. Start from a goal and find its conditions. Or start from something you already have and ask what conditions it can fulfill. Both are valid. Both are just conditions and condition fulfillers being identified honestly.
